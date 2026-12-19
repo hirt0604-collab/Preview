@@ -1,0 +1,92 @@
+[
+  {
+    "name": "T&M Planejados",
+    "slug": "tm-planejados",
+    "route": "/empresa/tm-planejados/",
+    "phone": "(15) 99618-3329",
+    "type": "Móveis planejados e marcenaria",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "JM Móveis Planejados",
+    "slug": "jm-moveis-planejados",
+    "route": "/empresa/jm-moveis-planejados/",
+    "phone": "(15) 99620-5667",
+    "type": "Móveis planejados",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "MC Móveis Planejados",
+    "slug": "mc-moveis-planejados",
+    "route": "/empresa/mc-moveis-planejados/",
+    "phone": "(15) 99826-1984",
+    "type": "Móveis planejados",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "Marcenaria Marcelinos",
+    "slug": "marcenaria-marcelinos",
+    "route": "/empresa/marcenaria-marcelinos/",
+    "phone": "(15) 99632-9075",
+    "type": "Marcenaria e móveis planejados",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "Leal Móveis Planejados",
+    "slug": "leal-moveis-planejados",
+    "route": "/empresa/leal-moveis-planejados/",
+    "phone": "(15) 99837-9829",
+    "type": "Móveis planejados",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "Mineiro Barbearia",
+    "slug": "mineiro-barbearia",
+    "route": "/empresa/mineiro-barbearia/",
+    "phone": "(15) 99783-2294",
+    "type": "Barbearia",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "Barbearia Kennedy Santos",
+    "slug": "barbearia-kennedy-santos",
+    "route": "/empresa/barbearia-kennedy-santos/",
+    "phone": "(15) 99685-6813",
+    "type": "Barbearia",
+    "official_logo_file_found": false,
+    "redesign_only": true
+  },
+  {
+    "name": "Christian Cravo Barbearia",
+    "slug": "christian-cravo-barbearia",
+    "route": "/empresa/christian-cravo-barbearia/",
+    "phone": "(15) 98815-1306",
+    "type": "Barbearia",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "Salão Dalva & Sibeli",
+    "slug": "salao-dalva-sibeli",
+    "route": "/empresa/salao-dalva-sibeli/",
+    "phone": "(15) 99180-9036",
+    "type": "Salão de beleza",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  },
+  {
+    "name": "Camarim Salão de Beleza",
+    "slug": "camarim-salao-de-beleza",
+    "route": "/empresa/camarim-salao-de-beleza/",
+    "phone": "(15) 99135-4080",
+    "type": "Salão de beleza",
+    "official_logo_file_found": false,
+    "redesign_only": false
+  }
+]
